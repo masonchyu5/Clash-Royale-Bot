@@ -1,3 +1,3 @@
 # Clash-Royale-Bot
-Behavioral cloning + PPO
+Behavioral cloning + PPO\
 Reverse-engineering with GDB
